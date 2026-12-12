@@ -46,7 +46,7 @@ Run a structured debate between two models, with a third as moderator:
 
 ```bash
 chatdelta debate \
-  --model-a openai:gpt-4o \
+  --model-a openai:gpt-6-luna \
   --model-b anthropic:claude-sonnet-4-6 \
   --moderator google:gemini-2.5-flash \
   --rounds 1 \
@@ -116,7 +116,7 @@ npm install chatdelta
 ```javascript
 import { createClient, executeParallel } from 'chatdelta';
 
-const openai = createClient('openai', process.env.OPENAI_KEY, 'gpt-4o');
+const openai = createClient('openai', process.env.OPENAI_KEY, 'gpt-6-luna');
 const results = await executeParallel([openai], 'Explain quantum computing');
 ```
 
@@ -129,7 +129,7 @@ go get github.com/chatdelta/chatdelta-go
 ```
 
 ```go
-client, err := chatdelta.CreateClient("openai", os.Getenv("OPENAI_KEY"), "gpt-4o", nil)
+client, err := chatdelta.CreateClient("openai", os.Getenv("OPENAI_KEY"), "gpt-6-luna", nil)
 response, err := client.SendPrompt(context.Background(), "What is AI?")
 ```
 
