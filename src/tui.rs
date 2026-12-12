@@ -92,7 +92,7 @@ impl AppState {
     fn create_welcome_message(name: &str) -> String {
         match name {
             "ChatGPT" => {
-                "🤖 Welcome to ChatGPT!\n\n🧠 Model: GPT-4o\n🏢 Provider: OpenAI\n\n✨ Ready to assist with your queries!\nI excel at general knowledge, coding, writing, and analysis."
+                "🤖 Welcome to ChatGPT!\n\n🧠 Model: GPT-6 Luna\n🏢 Provider: OpenAI\n\n✨ Ready to assist with your queries!\nI excel at general knowledge, coding, writing, and analysis."
             },
             "Gemini" => {
                 "🌟 Welcome to Gemini!\n\n🚀 Model: Gemini-1.5-Pro\n🏢 Provider: Google\n\n🎯 Ready for action!\nI'm great at multimodal tasks, long context understanding, and creative problem-solving."
