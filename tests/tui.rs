@@ -1,5 +1,5 @@
-use std::collections::HashMap;
 use chatdelta_base::tui::{AppState, ProviderState};
+use std::collections::HashMap;
 
 #[tokio::test]
 async fn test_app_state_new() {

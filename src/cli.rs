@@ -82,7 +82,7 @@ impl Args {
         if self.prompt.is_none() && !self.list_models && !self.test {
             return Err("Prompt is required unless using --list-models or --test".to_string());
         }
-        
+
         if let Some(prompt) = &self.prompt {
             if prompt.is_empty() {
                 return Err("Prompt cannot be empty".to_string());
@@ -103,13 +103,19 @@ impl Args {
 
         for ai in &self.only {
             if !matches!(ai.as_str(), "gpt" | "gemini" | "claude") {
-                return Err(format!("Unknown AI '{}'. Valid options: gpt, gemini, claude", ai));
+                return Err(format!(
+                    "Unknown AI '{}'. Valid options: gpt, gemini, claude",
+                    ai
+                ));
             }
         }
 
         for ai in &self.exclude {
             if !matches!(ai.as_str(), "gpt" | "gemini" | "claude") {
-                return Err(format!("Unknown AI '{}'. Valid options: gpt, gemini, claude", ai));
+                return Err(format!(
+                    "Unknown AI '{}'. Valid options: gpt, gemini, claude",
+                    ai
+                ));
             }
         }
 

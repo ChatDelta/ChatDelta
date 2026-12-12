@@ -128,7 +128,11 @@ pub fn log_interaction(
             }
             Err(e) => {
                 if !args.quiet {
-                    eprintln!("Warning: Failed to create log file {}: {}", path.display(), e);
+                    eprintln!(
+                        "Warning: Failed to create log file {}: {}",
+                        path.display(),
+                        e
+                    );
                 }
             }
         }
