@@ -47,7 +47,7 @@ pub struct Args {
     pub retries: u32,
 
     /// OpenAI model to use
-    #[arg(long, default_value = "gpt-4o")]
+    #[arg(long, default_value = "gpt-6-luna")]
     pub gpt_model: String,
 
     /// Gemini model to use

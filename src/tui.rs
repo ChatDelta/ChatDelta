@@ -104,7 +104,7 @@ impl AppState {
     
     fn create_provider_client(name: &str, config: &ClientConfig) -> Option<Box<dyn AiClient>> {
         let (env_var, provider_name, model) = match name {
-            "ChatGPT" => ("CHATGPT_API_KEY", "openai", "gpt-4o"),
+            "ChatGPT" => ("CHATGPT_API_KEY", "openai", "gpt-6-luna"),
             "Gemini" => ("GEMINI_API_KEY", "gemini", "gemini-1.5-pro"),
             "Claude" => ("CLAUDE_API_KEY", "claude", "claude-3-5-sonnet-20241022"),
             _ => return None,
